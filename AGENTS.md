@@ -379,6 +379,14 @@ even when it reports zero mechanical findings.
   output path in a fresh checkout.
 - Durable run artifacts live in the storage described in [DATA.md](DATA.md),
   never in git.
+- Create nothing in the folder that holds this repository (`..`): no git
+  worktrees, temporary folders, caches or run outputs. Content there has no
+  visible owner and piles up. Worktrees go in `.claude/worktrees/` inside the
+  repository; temporary files in the session's scratch folder, a job's
+  `$SLURM_TMPDIR`, or under `outputs/`; downloaded assets and caches under
+  `data/` or `outputs/`. A test or script that needs a temporary folder
+  creates it in one of those places, and a session removes the worktrees and
+  temporary folders it made before it ends.
 - Every diagnostic page under `docs/pages/<name>/` owns its generated assets.
 - Plans describe intended work. Trackers record changing state. Concepts and
   guides contain only durable facts.
