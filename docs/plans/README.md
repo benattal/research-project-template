@@ -19,7 +19,8 @@ results, the resume point) belongs in the matching tracker under
   same commit that lands it.
 - Update the plan only when the intended work, dependencies, or acceptance
   gates change. Evidence and chronology go in the tracker.
-- Link the plan and its tracker to each other in their first lines.
+- Link the plan and its tracker to each other in their first lines, and to
+  the workstream's [feedback record](../feedback/README.md) when it has one.
 - When a plan is complete, promote its durable decisions into concepts,
   implementation guides, or [provenance](../papers/provenance.md), then move
   the plan and tracker into `docs/archive/<date>/` (see

@@ -96,6 +96,7 @@ nav:
   - Tracking:
       - Tracker Index: tracking/README.md
       - Tracking Data: tracking/data/README.md
+  - Feedback: feedback/README.md
   - Historical Notes:
       - Index: historical/README.md
       - Mitsuba and DrJit:

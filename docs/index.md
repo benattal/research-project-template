@@ -53,6 +53,7 @@ and [training engineering](historical/training-engineering/README.md).
 - [Research provenance](papers/provenance.md)
 - [Plans](plans/README.md)
 - [Live tracking](tracking/README.md)
+- [Feedback](feedback/README.md): what the user said about how work was done
 - [Production configurations](production-configs.md)
 - [Archive](archive/README.md)
 

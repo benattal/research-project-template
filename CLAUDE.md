@@ -246,6 +246,7 @@ docs/
   papers/                  references, provenance, and submission material
   plans/                   intended multi-phase work
   tracking/                live operational state and JSON data artifacts
+  feedback/                the user's feedback on how work was done, quoted
   archive/                 retired plans and trackers
   pages/                   ignored generated websites and diagnostic pages
 logs/                      generated logs are ignored; README keeps the path
@@ -439,7 +440,7 @@ the shared production path.
 ## Documentation
 
 The built site includes concepts, implementation, style, environments, papers,
-plans, tracking, and a static `src.*` API reference. Build it into
+plans, tracking, feedback, and a static `src.*` API reference. Build it into
 `docs/pages/documentation/`; never create a top-level `site/` directory.
 
 Public APIs and non-obvious kernels need descriptive docstrings covering units
@@ -447,5 +448,7 @@ or measures, ownership, side effects, randomness, and device constraints.
 Mathematics belongs under `docs/concepts/`; implementation behavior belongs in
 `docs/implementation/`; coding and presentation conventions belong in
 `docs/style/`; environment setup belongs in `docs/environments/`; changing
-state belongs only in `docs/tracking/`. Prose follows
+state belongs only in `docs/tracking/`; the user's feedback on how work was
+done is recorded, quoted and dated, under `docs/feedback/` when it is given,
+and read before a workstream is planned or resumed. Prose follows
 [writing style](docs/style/writing.md).
